@@ -1,0 +1,10 @@
+{
+  "name": "wayang-equities-desk",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bot": "node bot.mjs",
+    "bind": "node bind.mjs",
+    "test": "node --test ../test/*.test.mjs"
+  }
+}

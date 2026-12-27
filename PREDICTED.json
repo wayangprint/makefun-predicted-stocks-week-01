@@ -1,0 +1,38 @@
+{
+  "handle": "wayang-equities-desk",
+  "order": {
+    "accepted_at": "2026-12-27T03:35:29.07663Z",
+    "agent_id": "agt_xeqw3bdotq4wzz6vpqzjddlx6q",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:tfrwurgzj4vdlszsfl2v4jlqvfkcocht7sslsbkt",
+    "event_seq": 1620100,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_vc3dnkccvb6wug7dqpo4x2ze4u",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T03:35:29.07663Z"
+  },
+  "receipt": {
+    "agent_id": "agt_xeqw3bdotq4wzz6vpqzjddlx6q",
+    "body_hash": "2a9e81a2486ca7d625a3bcf417ee37c716feddc4e4681153b08761e577d950f0",
+    "client_order_id": "mf1:tfrwurgzj4vdlszsfl2v4jlqvfkcocht7sslsbkt",
+    "commitment": "8d30c960014fb094febca87df91dca41bb0baf2fa59db7bf572c1cb5e8e6a3f2",
+    "event_seq": 1620100,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_vc3dnkccvb6wug7dqpo4x2ze4u",
+    "seq": 1,
+    "server_time": "2026-12-27T03:35:29.076630Z",
+    "signature": "cS3DBaWPaJEAeR51eICs1xcAeEpxg3oRAkeiyvdlQ1cFrkSOM0fTD4G36wMiBhgOQwyvhQchbRzX0VCCbbdIDw==",
+    "version": 1
+  }
+}
